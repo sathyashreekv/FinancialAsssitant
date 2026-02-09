@@ -1,5 +1,24 @@
 # Global Financial Data Agent 🌍
 
+## 🔗 Live Demo
+**[Click here to view the live app](https://financialasssitant-4zlhgonb3af8yfytr8n92m.streamlit.app/)**
+
+## 📸 Screenshots
+
+### Dashboard Overview
+![Dashboard](screenshots/dashboard.png)
+
+### Currency Exchange Rates
+![Currency](screenshots/currency.png)
+
+### Stock Market Indices with Map
+![Stock Market](screenshots/stock-map.png)
+
+### AI Analysis
+![AI Analysis](screenshots/ai-analysis.png)
+
+---
+
 ## Overview
 An LLM-powered financial agent built with **LangChain** and **Gemini AI** that provides real-time currency exchange rates, stock market data, and interactive visualizations for major countries.
 
